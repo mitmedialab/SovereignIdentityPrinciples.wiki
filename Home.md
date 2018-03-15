@@ -99,10 +99,10 @@ Supporters of the Windhover Principles agree to cooperate to build systems that 
 
 The Guiding Principles are what distinguish the Identity Ecosystem envisioned by the NSTIC from other Identity Ecosystems. They call for all identity solutions to be:
 
-●	Identity Solutions will be Privacy-Enhancing and Voluntary 
-●	Identity Solutions will be Secure and Resilient 
-●	Identity Solutions will be Interoperable
-●	Identity Solutions will be Cost-Effective and Easy To Use 
+* Identity Solutions will be Privacy-Enhancing and Voluntary 
+* Identity Solutions will be Secure and Resilient 
+* Identity Solutions will be Interoperable
+* Identity Solutions will be Cost-Effective and Easy To Use 
 
 ---------------------------------------------------
 
